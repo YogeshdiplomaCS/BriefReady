@@ -1,0 +1,8 @@
+.env
+.streamlit/secrets.toml
+*.db
+*.sqlite3
+__pycache__/
+.venv/
+venv/
+.idea/
